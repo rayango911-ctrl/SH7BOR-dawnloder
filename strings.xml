@@ -1,0 +1,29 @@
+<resources>
+  <string name="hint">رابط الوسائط</string>
+  <string name="paste">لصق</string>
+  <string name="analyze">تحليل</string>
+  <string name="download">تنزيل</string>
+  <string name="open">فتح</string>
+  <string name="delete">إلغاء / حذف</string>
+  <string name="unsupported">هذا الرابط غير مدعوم. استخدم رابط https مباشرًا لملف فيديو أو صوت.</string>
+  <string name="failed">تعذر الوصول إلى الرابط</string>
+  <string name="downloads">التنزيلات</string>
+  <string name="home">الرئيسية</string>
+  <string name="history">السجل</string>
+  <string name="settings">الإعدادات</string>
+  <string name="system">مظهر النظام</string>
+  <string name="light">فاتح</string>
+  <string name="dark">داكن</string>
+  <string name="wifi">عبر الشبكات غير المحدودة فقط</string>
+  <string name="language">اللغة</string>
+  <string name="about">ينزّل ملفات الوسائط المباشرة المسموح لك بحفظها.</string>
+  <string name="share">مشاركة</string>
+  <string name="retry">إعادة المحاولة</string>
+  <string name="clear">مسح السجل</string>
+  <string name="failedState">فشل</string>
+  <string name="waiting">في الانتظار</string>
+  <string name="pause">إيقاف مؤقت</string>
+  <string name="resume">استئناف</string>
+  <string name="paused">متوقف مؤقتًا</string>
+  <string name="remove">إزالة</string>
+</resources>
